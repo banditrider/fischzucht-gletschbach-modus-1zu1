@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8"><meta http-equiv="content-security-policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src 'none'; form-action 'self' https://sendfox.com; base-uri 'none'">
+<title>Shop – Fischzucht Gletschbach</title>
+<meta name="description" content="Hofladen-Shop: frische und geräucherte Forellen, Erlebnisse und Geschenkgutscheine. Abholung im Hofladen oder gekühlter Versand.">
+<link rel="canonical" href="https://banditrider.github.io/fischzucht-gletschbach-modus-1zu1/shop.html">
+<meta property="og:title" content="Shop – Fischzucht Gletschbach">
+<meta property="og:description" content="Hofladen-Shop: frische und geräucherte Forellen, Erlebnisse und Geschenkgutscheine. Abholung im Hofladen oder gekühlter Versand.">
+<meta property="og:url" content="https://banditrider.github.io/fischzucht-gletschbach-modus-1zu1/shop.html">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<link href="fonts/google-9d5b667c-3.css" rel="stylesheet">
+<style>
+:root{--bg:#eef3f2;--surface:#ffffff;--ink:#16302b;--muted:#557069;--water:#2f7f86;--trout:#d4685a;--line:#cfdcd9;--font-display:"Young Serif",Georgia,"Times New Roman",serif;--font-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1c1a;--surface:#172825;--ink:#e4efec;--muted:#9ab5ae;--water:#5fb7bd;--trout:#ee8a7c;--line:#2a403b;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,5vw,3.4rem)}
+h3{font-size:1.25rem}
+p{margin:0}
+a{color:var(--water)}
+:focus-visible{outline:3px solid var(--trout);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.prose{max-width:66ch;display:grid;gap:14px}
+.demo-bar{background:var(--ink);color:var(--bg);font-size:.85rem;text-align:center;padding:6px 16px}
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px 20px;max-width:1100px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand b{font-family:var(--font-display);font-weight:400;font-size:1.2rem}
+.brand small{display:block;font-size:.75rem;color:var(--muted);line-height:1}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;color:var(--ink);padding:6px 12px;border-radius:999px;font-weight:500}
+.nav nav a[aria-current="page"]{background:var(--water);color:var(--surface)}
+.block{padding:48px 0;display:grid;gap:24px}
+.shop-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.vh{position:absolute;opacity:0;width:0;height:0;pointer-events:none}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9rem;cursor:pointer}
+#f-alle:checked ~ .shop-head label[for="f-alle"],#f-frisch:checked ~ .shop-head label[for="f-frisch"],#f-geraeuchert:checked ~ .shop-head label[for="f-geraeuchert"],#f-erlebnis:checked ~ .shop-head label[for="f-erlebnis"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+#f-alle:focus-visible ~ .shop-head label[for="f-alle"],#f-frisch:focus-visible ~ .shop-head label[for="f-frisch"],#f-geraeuchert:focus-visible ~ .shop-head label[for="f-geraeuchert"],#f-erlebnis:focus-visible ~ .shop-head label[for="f-erlebnis"]{outline:3px solid var(--trout);outline-offset:2px}
+#f-frisch:checked ~ .products .product:not([data-cat="frisch"]),#f-geraeuchert:checked ~ .products .product:not([data-cat="geraeuchert"]),#f-erlebnis:checked ~ .products .product:not([data-cat="erlebnis"]){display:none}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.product .pic{background:var(--bg);aspect-ratio:16/9;display:grid;place-items:center}
+.product .pic svg{width:70%;height:auto}
+.product .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.product .meta{font-size:.85rem;color:var(--muted)}
+.product .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;gap:10px;flex-wrap:wrap}
+.price{font-weight:700;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;color:var(--trout);text-transform:uppercase;letter-spacing:.05em}
+.add{display:inline-block;text-decoration:none;background:var(--water);color:var(--surface);border:0;border-radius:999px;padding:8px 16px;font:inherit;font-weight:600;cursor:pointer}
+.note{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:16px 20px;color:var(--muted);font-size:.95rem}
+footer.site{background:var(--ink);color:var(--bg);margin-top:40px}
+footer.site .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;padding:40px 20px}
+footer.site a{color:var(--bg)}
+footer.site h4{margin:0 0 8px;font-family:var(--font-display);font-weight:400;font-size:1.1rem}
+footer.site p,footer.site li{opacity:.85;font-size:.95rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+@media (max-width:820px){.products{grid-template-columns:1fr 1fr}footer.site .wrap{grid-template-columns:1fr}}
+@media (max-width:480px){.products{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo-Website · Fischzucht Gletschbach ist ein fiktiver Betrieb</div>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--water)"/><path d="M6 26 L14 15 L19 21 L25 11 L34 26 Z" fill="var(--surface)"/><path d="M11 30c4-3 10-3 16 0-6 3-12 3-16 0z" fill="var(--trout)"/></svg>
+      <span><b>Fischzucht Gletschbach</b><small>Forellen aus 1420 m ü. M.</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="index.html">Start</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="shop.html" aria-current="page">Shop</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap block">
+    <input class="vh" type="radio" name="f" id="f-alle" checked aria-label="Alle">
+    <input class="vh" type="radio" name="f" id="f-frisch" aria-label="Frisch">
+    <input class="vh" type="radio" name="f" id="f-geraeuchert" aria-label="Geräuchert">
+    <input class="vh" type="radio" name="f" id="f-erlebnis" aria-label="Erlebnis">
+    <div class="shop-head">
+      <div class="prose" style="gap:8px">
+        <h1>Hofladen-Shop</h1>
+        <p style="color:var(--muted)">Frisch geschlachtet oder geräuchert. Abholung im Hofladen oder gekühlter Versand.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Produkte filtern">
+        <label class="chip" for="f-alle">Alle</label>
+        <label class="chip" for="f-frisch">Frisch</label>
+        <label class="chip" for="f-geraeuchert">Geräuchert</label>
+        <label class="chip" for="f-erlebnis">Erlebnis</label>
+      </div>
+    </div>
+    <div class="products" id="products">
+      <article class="product" data-cat="frisch">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--trout)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--trout)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Frisch</span><h3>Bachforelle ganz</h3><p class="meta">ausgenommen, ca. 300–350 g</p>
+        <div class="row"><span><span class="price">CHF 14.50</span> <span class="meta">pro Stück</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Bestellung%3A%20Bachforelle%20ganz">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="frisch">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--trout)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--trout)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Frisch</span><h3>Forellenfilets</h3><p class="meta">mit Haut, entgrätet, 2 × ca. 120 g</p>
+        <div class="row"><span><span class="price">CHF 19.80</span> <span class="meta">pro Packung</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Bestellung%3A%20Forellenfilets">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="frisch">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--water)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--water)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Frisch</span><h3>Seesaibling ganz</h3><p class="meta">ausgenommen, ca. 400 g</p>
+        <div class="row"><span><span class="price">CHF 18.90</span> <span class="meta">pro Stück</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Bestellung%3A%20Seesaibling%20ganz">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="geraeuchert">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--muted)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--muted)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Geräuchert</span><h3>Geräucherte Filets</h3><p class="meta">Buchenholz, 6 h, 2 × ca. 100 g</p>
+        <div class="row"><span><span class="price">CHF 16.50</span> <span class="meta">pro Packung</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Bestellung%3A%20Ger%C3%A4ucherte%20Filets">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="geraeuchert">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--muted)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--muted)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Geräuchert</span><h3>Räucherforellen-Mousse</h3><p class="meta">mit Meerrettich, 150 g Glas</p>
+        <div class="row"><span><span class="price">CHF 9.80</span> <span class="meta">pro Glas</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Bestellung%3A%20R%C3%A4ucherforellen-Mousse">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="geraeuchert">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--trout)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--trout)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Spezialität</span><h3>Forellenkaviar</h3><p class="meta">leicht gesalzen, 50 g</p>
+        <div class="row"><span><span class="price">CHF 24.00</span> <span class="meta">pro Dose</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Bestellung%3A%20Forellenkaviar">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="erlebnis">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--water)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--water)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Erlebnis</span><h3>Fischen am Teich</h3><p class="meta">2 Stunden inkl. Rute, 1 Fisch inklusive</p>
+        <div class="row"><span><span class="price">CHF 35.00</span> <span class="meta">pro Person</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Buchung%3A%20Fischen%20am%20Teich">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="erlebnis">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--water)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--water)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Erlebnis</span><h3>Führung Bruthaus</h3><p class="meta">60 Min., Gruppen bis 15 Personen</p>
+        <div class="row"><span><span class="price">CHF 120.00</span> <span class="meta">pro Gruppe</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Buchung%3A%20F%C3%BChrung%20Bruthaus">Bestellen</a></div></div>
+      </article>
+      <article class="product" data-cat="erlebnis">
+        <div class="pic"><svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 45 C50 10 160 10 200 45 C160 80 50 80 10 45 Z" fill="var(--ink)"/><path d="M200 45 L235 20 L226 45 L235 70 Z" fill="var(--ink)"/><circle cx="40" cy="40" r="5" fill="var(--surface)"/><path d="M30 55 C80 66 150 64 195 48" stroke="var(--surface)" stroke-width="3" fill="none" opacity=".5"/></svg></div>
+        <div class="body"><span class="tag">Geschenk</span><h3>Geschenkgutschein</h3><p class="meta">einlösbar im Shop und Hofladen</p>
+        <div class="row"><span><span class="price">CHF 50.00</span> <span class="meta">pro Gutschein</span></span><a class="add" href="mailto:hallo@gletschbach.example?subject=Bestellung%3A%20Geschenkgutschein">Bestellen</a></div></div>
+      </article>
+    </div>
+    <p class="note">Frischfisch ist 3 Tage haltbar (0–2 °C), Räucherware 14 Tage. Versand gekühlt CHF 14.–, ab CHF 120.– gratis. Abholung im Hofladen kostenlos.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <h4>Fischzucht Gletschbach</h4>
+      <p>Gletschbachweg 4, 7599 Murtaira<br>+41 81 000 00 00 · hallo@gletschbach.example</p>
+    </div>
+    <div>
+      <h4>Seiten</h4>
+      <ul><li><a href="index.html">Start</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutzerklärung</a></li></ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
